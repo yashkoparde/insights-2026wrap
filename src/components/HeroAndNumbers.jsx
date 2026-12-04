@@ -1,5 +1,4 @@
-import { ArrowDownRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
-import { useState } from 'react';
+import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 import { CountUp, Reveal } from './Reveal';
 
 const ISSUE_CONTENTS = [
@@ -14,9 +13,6 @@ const ISSUE_CONTENTS = [
 ];
 
 export function HeroAndNumbers({ metrics }) {
-  const [viewMode, setViewMode] = useState('totals');
-  const [hasToggledMode, setHasToggledMode] = useState(false);
-
   return (
     <>
       <section id="overview" aria-labelledby="hero-title" className="hero-band">
@@ -86,15 +82,15 @@ export function HeroAndNumbers({ metrics }) {
                   </div>
                 </div>
 
-                {/* Compact 3-photo preview strip inside Hero: IBM Bengaluru + Eren @ Paytm Mumbai + Code Nakshatra */}
+                {/* Compact 3-photo preview strip inside Hero: Bharat Vibhushan + Eren @ Paytm Mumbai + Code Nakshatra */}
                 <div className="mt-2.5 grid grid-cols-3 gap-2">
                   <div className="overflow-hidden border border-white/10 bg-[#06060C]">
                     <img
-                      src="/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_2.jpg"
-                      alt="IBM Bengaluru keynote Q&A"
-                      width="1200"
-                      height="675"
-                      className="block w-full aspect-[16/10] object-cover object-[50%_28%]"
+                      src="/media/awards/01-bharat-vibhushan.jpg"
+                      alt="Bharat Vibhushan Samman 2026 ceremony"
+                      width="1400"
+                      height="934"
+                      className="block w-full aspect-[16/10] object-cover object-[50%_20%]"
                     />
                   </div>
                   <div className="overflow-hidden border border-white/10 bg-[#06060C]">
@@ -144,32 +140,10 @@ export function HeroAndNumbers({ metrics }) {
             <span className="chapter-label">2026 in Numbers</span>
           </div>
 
-          <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
+          <div className="mb-10">
             <h2 id="numbers-title" className="display-chisel text-4xl md:text-6xl text-white">
               2026 in Numbers
             </h2>
-
-            <div className="flex items-center gap-2" role="group" aria-label="Number view mode">
-              <button
-                type="button"
-                className="filter-tab"
-                aria-pressed={viewMode === 'totals'}
-                onClick={() => setViewMode('totals')}
-              >
-                Headline Impact
-              </button>
-              <button
-                type="button"
-                className="filter-tab filter-tab--violet"
-                aria-pressed={viewMode === 'breakdown'}
-                onClick={() => {
-                  setHasToggledMode(true);
-                  setViewMode('breakdown');
-                }}
-              >
-                Event Breakdown
-              </button>
-            </div>
           </div>
 
           <Reveal>
@@ -195,119 +169,95 @@ export function HeroAndNumbers({ metrics }) {
             </div>
           </Reveal>
 
-          {viewMode === 'totals' ? (
-            <dl className="mt-8 grid grid-cols-2 lg:grid-cols-4 border-t border-l border-white/10">
-              <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#0E0F1C]">
-                <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
-                  Unique Events
-                </dt>
-                <dd className="display-chisel text-4xl md:text-6xl text-white mt-2">
-                  <CountUp target={metrics.uniqueEventsTotal} skipAnimation={hasToggledMode} />
-                </dd>
-                <p className="text-[11px] text-[#71717A] mt-2">
-                  {metrics.caEventsStandalone} Campus + {metrics.sponsoredEventsUnique} Sponsored
-                </p>
-              </div>
-
-              <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
-                <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
-                  CA Sessions
-                </dt>
-                <dd className="display-chisel text-4xl md:text-6xl text-[#E11D74] mt-2">
-                  <CountUp target={metrics.caEventsRaw} skipAnimation={hasToggledMode} />
-                </dd>
-                <p className="text-[11px] text-[#71717A] mt-2">
-                  {metrics.caOfflineCount} Offline · {metrics.caOnlineCount} Online
-                </p>
-              </div>
-
-              <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
-                <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
-                  Sponsored Events
-                </dt>
-                <dd className="display-chisel text-4xl md:text-6xl text-[#8B5CF6] mt-2">
-                  <CountUp target={metrics.sponsoredEventsUnique} skipAnimation={hasToggledMode} />
-                </dd>
-                <p className="text-[11px] text-[#71717A] mt-2">
-                  Phase 1: {metrics.sponsoredPhase1Count} · Phase 2: {metrics.sponsoredPhase2Count}
-                </p>
-              </div>
-
-              <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#0E0F1C]">
-                <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
-                  National Awards
-                </dt>
-                <dd className="display-chisel text-4xl md:text-6xl text-[#D946EF] mt-2">
-                  0<CountUp target={metrics.awardsCount} skipAnimation={hasToggledMode} />
-                </dd>
-                <p className="text-[11px] text-[#71717A] mt-2">Woven across Jan–Dec flow</p>
-              </div>
-
-              <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
-                <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
-                  Institutions
-                </dt>
-                <dd className="display-chisel text-4xl md:text-6xl text-white mt-2">
-                  <CountUp target={metrics.institutionsReached} skipAnimation={hasToggledMode} />
-                </dd>
-                <p className="text-[11px] text-[#71717A] mt-2">Campuses &amp; partner hubs</p>
-              </div>
-
-              <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
-                <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
-                  Cities Reached
-                </dt>
-                <dd className="display-chisel text-4xl md:text-6xl text-white mt-2">
-                  <CountUp target={metrics.citiesReached} skipAnimation={hasToggledMode} />
-                </dd>
-                <p className="text-[11px] text-[#71717A] mt-2">Pan-India footprint</p>
-              </div>
-
-              <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
-                <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
-                  States Reached
-                </dt>
-                <dd className="display-chisel text-4xl md:text-6xl text-white mt-2">
-                  <CountUp target={metrics.statesReached} skipAnimation={hasToggledMode} />
-                </dd>
-                <p className="text-[11px] text-[#71717A] mt-2">Verified regions</p>
-              </div>
-
-              <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#0E0F1C]">
-                <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
-                  Students Impacted
-                </dt>
-                <dd className="display-chisel text-4xl md:text-5xl text-white mt-2">
-                  <CountUp target={metrics.caParticipantsMin} suffix="+" skipAnimation={hasToggledMode} />
-                </dd>
-                <p className="text-[11px] text-[#71717A] mt-2">
-                  Logged CA attendees · 50K+ ecosystem
-                </p>
-              </div>
-            </dl>
-          ) : (
-            <div className="mt-8 border border-white/12 bg-[#06060C] p-6 grid gap-6 md:grid-cols-3 text-xs text-[#A1A1AA]">
-              <div>
-                <p className="font-editorial-mono uppercase tracking-wider text-[#8B5CF6] mb-1.5 flex items-center gap-1.5">
-                  <CheckCircle2 size={13} aria-hidden="true" />
-                  <span>Unified 12-Month Ledger</span>
-                </p>
-                <p>53 standalone campus events + 30 unique sponsored collaborations + 8 honours.</p>
-              </div>
-              <div>
-                <p className="font-editorial-mono uppercase tracking-wider text-[#8B5CF6] mb-1.5">
-                  Zero Double-Counting
-                </p>
-                <p>5 co-hosted flagships (IBM, Paytm, Microsoft, BIT Sindri, SRM) merged into single entries.</p>
-              </div>
-              <div>
-                <p className="font-editorial-mono uppercase tracking-wider text-[#8B5CF6] mb-1.5">
-                  Visual Documentation
-                </p>
-                <p>{metrics.totalPhotosInGallery} verified photographs across all chapters &amp; 2026 archives.</p>
-              </div>
+          <dl className="mt-8 grid grid-cols-2 lg:grid-cols-4 border-t border-l border-white/10">
+            <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#0E0F1C]">
+              <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
+                Unique Events
+              </dt>
+              <dd className="display-chisel text-4xl md:text-6xl text-white mt-2">
+                <CountUp target={metrics.uniqueEventsTotal} />
+              </dd>
+              <p className="text-[11px] text-[#71717A] mt-2">
+                {metrics.caEventsStandalone} Campus + {metrics.sponsoredEventsUnique} Sponsored
+              </p>
             </div>
-          )}
+
+            <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
+              <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
+                CA Sessions
+              </dt>
+              <dd className="display-chisel text-4xl md:text-6xl text-[#E11D74] mt-2">
+                <CountUp target={metrics.caEventsRaw} />
+              </dd>
+              <p className="text-[11px] text-[#71717A] mt-2">
+                {metrics.caOfflineCount} Offline · {metrics.caOnlineCount} Online
+              </p>
+            </div>
+
+            <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
+              <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
+                Sponsored Events
+              </dt>
+              <dd className="display-chisel text-4xl md:text-6xl text-[#8B5CF6] mt-2">
+                <CountUp target={metrics.sponsoredEventsUnique} />
+              </dd>
+              <p className="text-[11px] text-[#71717A] mt-2">
+                Phase 1: {metrics.sponsoredPhase1Count} · Phase 2: {metrics.sponsoredPhase2Count}
+              </p>
+            </div>
+
+            <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#0E0F1C]">
+              <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
+                National Awards
+              </dt>
+              <dd className="display-chisel text-4xl md:text-6xl text-[#D946EF] mt-2">
+                0<CountUp target={metrics.awardsCount} />
+              </dd>
+              <p className="text-[11px] text-[#71717A] mt-2">Woven across Jan–Dec flow</p>
+            </div>
+
+            <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
+              <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
+                Institutions
+              </dt>
+              <dd className="display-chisel text-4xl md:text-6xl text-white mt-2">
+                <CountUp target={metrics.institutionsReached} />
+              </dd>
+              <p className="text-[11px] text-[#71717A] mt-2">Campuses &amp; partner hubs</p>
+            </div>
+
+            <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
+              <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
+                Cities Reached
+              </dt>
+              <dd className="display-chisel text-4xl md:text-6xl text-white mt-2">
+                <CountUp target={metrics.citiesReached} />
+              </dd>
+              <p className="text-[11px] text-[#71717A] mt-2">Pan-India footprint</p>
+            </div>
+
+            <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#06060C]">
+              <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
+                States Reached
+              </dt>
+              <dd className="display-chisel text-4xl md:text-6xl text-white mt-2">
+                <CountUp target={metrics.statesReached} />
+              </dd>
+              <p className="text-[11px] text-[#71717A] mt-2">Verified regions</p>
+            </div>
+
+            <div className="border-r border-b border-white/10 p-5 md:p-7 bg-[#0E0F1C]">
+              <dt className="font-editorial-mono text-[10px] uppercase tracking-[0.18em] text-[#A1A1AA]">
+                Students Impacted
+              </dt>
+              <dd className="display-chisel text-4xl md:text-5xl text-white mt-2">
+                <CountUp target={metrics.caParticipantsMin} suffix="+" />
+              </dd>
+              <p className="text-[11px] text-[#71717A] mt-2">
+                Logged CA attendees · 50K+ ecosystem
+              </p>
+            </div>
+          </dl>
         </div>
       </section>
     </>

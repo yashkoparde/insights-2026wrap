@@ -1,4 +1,3 @@
-import { MapPin } from 'lucide-react';
 import { Reveal } from './Reveal';
 
 export function InstitutionalHighlights({ highlights, onOpenPhoto }) {
@@ -69,9 +68,8 @@ export function InstitutionalHighlights({ highlights, onOpenPhoto }) {
                     <h3 className="text-2xl font-extrabold text-white tracking-tight mt-1.5">
                       {item.title}
                     </h3>
-                    <p className="mt-1.5 inline-flex items-center gap-1.5 font-editorial-mono text-xs text-[#71717A]">
-                      <MapPin size={12} aria-hidden="true" />
-                      <span>{item.dateLocation}</span>
+                    <p className="mt-1.5 font-editorial-mono text-xs text-[#71717A]">
+                      {item.dateLocation}
                     </p>
                     <p className="mt-3 text-sm text-[#A1A1AA]">{item.description}</p>
                   </div>

@@ -1,4 +1,3 @@
-import { MapPin, Users } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { CountUp, Reveal } from './Reveal';
 
@@ -123,14 +122,7 @@ export function AmbassadorEcosystem({
                       }`}
                     >
                       <div className="flex items-center justify-between text-xs mb-1">
-                        <span className="font-semibold text-white inline-flex items-center gap-1.5">
-                          <MapPin
-                            size={12}
-                            className={active ? 'text-[#E11D74]' : 'text-[#8B5CF6]'}
-                            aria-hidden="true"
-                          />
-                          {key}
-                        </span>
+                        <span className="font-semibold text-white">{key}</span>
                         <span className="font-editorial-mono text-[11px] text-[#A1A1AA] tabular-nums">
                           {item.events}
                         </span>
@@ -187,7 +179,9 @@ export function AmbassadorEcosystem({
                 <h3 className="text-base font-extrabold text-white">
                   Event-Leading Ambassadors ({caLeaderboard.length})
                 </h3>
-                <Users size={16} className="text-[#E11D74]" aria-hidden="true" />
+                <span className="font-editorial-mono text-[10px] uppercase tracking-wider text-[#E11D74]">
+                  Ranked
+                </span>
               </div>
 
               <div className="divide-y divide-white/8 max-h-[420px] overflow-y-auto pr-1">
