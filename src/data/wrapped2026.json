@@ -17,7 +17,7 @@
     "institutionsReached": 56,
     "caParticipantsMin": 5580,
     "caParticipantsMax": 6248,
-    "totalPhotosInGallery": 256
+    "totalPhotosInGallery": 255
   },
   "wrappedStories": [
     {
@@ -299,15 +299,15 @@
         "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_3.jpg",
         "w": 900,
         "h": 1200,
-        "caption": "IBM Event · Avani Pawar Keynote",
+        "caption": "IBM Event · Yash Koparde Keynote",
         "location": "IBM Office, Bengaluru · 10 Oct"
       },
       {
-        "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_2.jpg",
+        "src": "/media/drive/1Y1QNLZnx4KNRzORAFi4Ar-Ayp-ggdyJY_1.jpg",
         "w": 1200,
         "h": 675,
-        "caption": "IBM Event · Live Showcase",
-        "location": "IBM Office, Bengaluru · 10 Oct"
+        "caption": "IIM Calcutta · E-Cell Genesis",
+        "location": "Kolkata · 30 Oct"
       }
     ],
     "November": [
@@ -342,11 +342,11 @@
         "location": "Innovation of the Year"
       },
       {
-        "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_1.jpg",
+        "src": "/media/drive/1o--rW5owJc4T-6XNRcsf_47fUUH_oTNq_3.jpg",
         "w": 1200,
-        "h": 675,
-        "caption": "CA Season 2 Launch",
-        "location": "1 Dec 2026"
+        "h": 900,
+        "caption": "CA Season 2 Network Launch",
+        "location": "1 Dec 2026 · Pan-India"
       },
       {
         "src": "/media/campus/tiips-code-nakshatra.jpg",
@@ -3347,24 +3347,10 @@
       "featured": true,
       "photos": [
         {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_1.jpg",
-          "w": 1200,
-          "h": 675,
-          "label": "Content Pics Shared folder",
-          "representative": false
-        },
-        {
           "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_2.jpg",
           "w": 1200,
           "h": 675,
           "label": "Copy of 0.jpeg",
-          "representative": false
-        },
-        {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_3.jpg",
-          "w": 900,
-          "h": 1200,
-          "label": "Copy of 1.jpeg",
           "representative": false
         }
       ]
@@ -3431,25 +3417,18 @@
       "featured": false,
       "photos": [
         {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_1.jpg",
+          "src": "/media/drive/1IkTqtm_Zf352wP3P7XqkJmpebmc0WTi2_1.jpg",
           "w": 1200,
-          "h": 675,
-          "label": "Content Pics Shared folder",
-          "representative": false
+          "h": 640,
+          "label": "photo",
+          "representative": true
         },
         {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_2.jpg",
+          "src": "/media/drive/1IkTqtm_Zf352wP3P7XqkJmpebmc0WTi2_2.jpg",
           "w": 1200,
-          "h": 675,
-          "label": "Copy of 0.jpeg",
-          "representative": false
-        },
-        {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_3.jpg",
-          "w": 900,
-          "h": 1200,
-          "label": "Copy of 1.jpeg",
-          "representative": false
+          "h": 642,
+          "label": "photo",
+          "representative": true
         }
       ]
     },
@@ -6249,24 +6228,10 @@
       "venue": "IBM Office, Bengaluru",
       "photos": [
         {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_1.jpg",
-          "w": 1200,
-          "h": 675,
-          "label": "Content Pics Shared folder",
-          "representative": false
-        },
-        {
           "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_2.jpg",
           "w": 1200,
           "h": 675,
           "label": "Copy of 0.jpeg",
-          "representative": false
-        },
-        {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_3.jpg",
-          "w": 900,
-          "h": 1200,
-          "label": "Copy of 1.jpeg",
           "representative": false
         }
       ],
@@ -6335,25 +6300,18 @@
       "venue": null,
       "photos": [
         {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_1.jpg",
+          "src": "/media/drive/1IkTqtm_Zf352wP3P7XqkJmpebmc0WTi2_1.jpg",
           "w": 1200,
-          "h": 675,
-          "label": "Content Pics Shared folder",
-          "representative": false
+          "h": 640,
+          "label": "photo",
+          "representative": true
         },
         {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_2.jpg",
+          "src": "/media/drive/1IkTqtm_Zf352wP3P7XqkJmpebmc0WTi2_2.jpg",
           "w": 1200,
-          "h": 675,
-          "label": "Copy of 0.jpeg",
-          "representative": false
-        },
-        {
-          "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_3.jpg",
-          "w": 900,
-          "h": 1200,
-          "label": "Copy of 1.jpeg",
-          "representative": false
+          "h": 642,
+          "label": "photo",
+          "representative": true
         }
       ],
       "status": null,
@@ -7046,109 +7004,109 @@
       "description": "Flagship developer activation hosted at Microsoft Gurugram.",
       "impactStat": "Microsoft Office Hub",
       "photo": {
-        "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_2.jpg",
-        "w": 1200,
-        "h": 675,
-        "caption": "Enterprise Tech Showcase",
-        "location": "Gurugram"
+        "src": "/media/campus/rayat-bahra-codestone.jpg",
+        "w": 1280,
+        "h": 852
       }
     }
   ],
   "team": [
     {
       "num": "01",
-      "name": "Prashant Sir",
-      "fullName": "Prashant Kolhe",
+      "name": "Prashant Kolhe",
       "role": "Co-Founder & Managing Director, Thore Network",
       "photo": "/media/team/prashant.jpg",
-      "w": 600,
-      "h": 600,
-      "photoSource": "Maharashtra Ratna Ceremony Archive",
+      "w": 800,
+      "h": 800,
+      "photoSource": "LinkedIn Profile Portrait",
       "linkedinUrl": "https://www.linkedin.com/in/prashant-kolhe-30727b16"
     },
     {
       "num": "02",
-      "name": "Alok Sir",
-      "fullName": "Alok Kumar",
-      "role": "Founder & CEO, Thore Network / iNSIGHTS",
+      "name": "Alok Kumar",
+      "role": "CEO, Executive Chairman & Co-Founder, Thore Network",
       "photo": "/media/team/alok.jpg",
-      "w": 600,
-      "h": 600,
-      "photoSource": "Bharat Vibhushan Ceremony Archive"
+      "w": 800,
+      "h": 800,
+      "photoSource": "LinkedIn Profile Portrait",
+      "linkedinUrl": "https://www.linkedin.com/in/alok-kumar-805a918/"
     },
     {
       "num": "03",
-      "name": "Rai Ma'am",
-      "fullName": "Sudakshina Mukherjee",
-      "role": "Core Leadership & Strategy",
+      "name": "Sudakshina Mukherjee",
+      "role": "Core Leadership · Team Lead & VP, SMIFS Limited",
       "photo": null,
-      "photoSource": "LinkedIn portrait requires sign-in",
+      "photoSource": "No profile photo uploaded on LinkedIn",
       "linkedinUrl": "https://www.linkedin.com/in/sudakshina-mukherjee-3b0b43a6"
     },
     {
       "num": "04",
-      "name": "Pariddhi Ma'am",
-      "fullName": "Paridhi Dalmia",
-      "role": "Core Team",
-      "photo": null,
-      "photoSource": "LinkedIn portrait requires sign-in",
+      "name": "Paridhi Dalmia",
+      "role": "Media Marketing, Brand Management & Stakeholder Engagement",
+      "photo": "/media/team/paridhi.jpg",
+      "w": 800,
+      "h": 800,
+      "photoSource": "LinkedIn Profile Portrait",
       "linkedinUrl": "https://www.linkedin.com/in/paridhi-dalmia-9a54403a7"
     },
     {
       "num": "05",
-      "name": "Avani Ma'am",
-      "fullName": "Avani Pawar",
-      "role": "Core Team & Ecosystem Presenter",
-      "photo": null,
-      "photoSource": "LinkedIn portrait requires sign-in",
+      "name": "Avani Pawar",
+      "role": "Founder's Office & Brand Manager, Thore Network",
+      "photo": "/media/team/avani.jpg",
+      "w": 800,
+      "h": 800,
+      "photoSource": "LinkedIn Profile Portrait",
       "linkedinUrl": "https://www.linkedin.com/in/avani-pawar-8a3a80315/"
     },
     {
       "num": "06",
-      "name": "Yash",
-      "fullName": "Yash Koparde",
-      "role": "Lead Organiser & Core Operations",
+      "name": "Yash Koparde",
+      "role": "Business & Growth, Thore Network",
       "photo": "/media/team/yash.jpg",
-      "w": 600,
-      "h": 600,
-      "photoSource": "IBM Bengaluru Keynote Archive"
+      "w": 800,
+      "h": 800,
+      "photoSource": "LinkedIn Profile Portrait",
+      "linkedinUrl": "https://www.linkedin.com/in/yashkoparde/"
     },
     {
       "num": "07",
-      "name": "Riya",
-      "role": "Core Team & Campus Operations",
+      "name": "Riya Ojha",
+      "role": "Core Campus Operations & CA, iNSIGHTS (BIT Sindri)",
       "photo": "/media/team/riya.jpg",
-      "w": 600,
-      "h": 600,
-      "photoSource": "BIT Sindri Stage Archive"
+      "w": 800,
+      "h": 800,
+      "photoSource": "LinkedIn Profile Portrait",
+      "linkedinUrl": "https://www.linkedin.com/in/riya-ojha-9b93a5328/"
     },
     {
       "num": "08",
-      "name": "Fiza",
-      "fullName": "Khan Fiza Hafizur Rehman",
-      "role": "Core Team & Community",
+      "name": "Fiza Khan",
+      "role": "Community Manager, iNSIGHTS",
       "photo": "/media/team/fiza.jpg",
-      "w": 600,
-      "h": 600,
-      "photoSource": "Rizvi College Mumbai Archive"
+      "w": 800,
+      "h": 800,
+      "photoSource": "LinkedIn Profile Portrait",
+      "linkedinUrl": "https://www.linkedin.com/in/fiza-khan-b11352351/"
     },
     {
       "num": "09",
-      "name": "Bhumi",
-      "fullName": "Bhumi Singh",
-      "role": "Core Team & Campus Activations",
+      "name": "Bhumi Singh",
+      "role": "Community Management, iNSIGHTS · Thore Network",
       "photo": "/media/team/bhumi.jpg",
-      "w": 600,
-      "h": 600,
-      "photoSource": "KIT Kanpur Session Archive"
+      "w": 800,
+      "h": 800,
+      "photoSource": "LinkedIn Profile Portrait",
+      "linkedinUrl": "https://www.linkedin.com/in/bhumi-singh-33605335a/"
     },
     {
       "num": "10",
-      "name": "Likitha",
-      "fullName": "Likitha H G",
-      "role": "Core Team · AI & ML",
-      "photo": null,
-      "photoSource": "LinkedIn portrait requires sign-in",
+      "name": "Likitha H G",
+      "role": "Institutional Outreach & Partnerships, iNSIGHTS · AI & ML",
+      "photo": "/media/team/likitha.jpg",
+      "w": 800,
+      "h": 800,
+      "photoSource": "LinkedIn Profile Portrait",
       "linkedinUrl": "https://www.linkedin.com/in/likitha-hg"
     }
   ],
@@ -8627,15 +8585,6 @@
       "caption": "Mongo DB Workshop",
       "organiser": "Eren",
       "location": "Paytm Office",
-      "category": "IBM & Flagship"
-    },
-    {
-      "src": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_4.jpg",
-      "w": 1200,
-      "h": 675,
-      "caption": "IBM iNSIGHTS Awareness",
-      "organiser": "Yash Koparde",
-      "location": "IBM Office, Bengaluru",
       "category": "IBM & Flagship"
     },
     {
