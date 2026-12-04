@@ -61,8 +61,9 @@ export function TeamSection({ team, onOpenPhoto }) {
                 Ten People. One Shared Mission.
               </h3>
               <p className="text-xs md:text-sm text-[#A1A1AA] mt-3">
-                Prashant Sir, Alok Sir, Rai Ma’am, Pariddhi Ma’am, Avani Ma’am, Yash, Riya, Fiza,
-                Bhumi, and Likitha — powering iNSIGHTS across 2026.
+                Prashant Kolhe, Alok Kumar, Sudakshina Mukherjee, Paridhi Dalmia, Avani Pawar, Yash
+                Koparde, Riya Ojha, Fiza Khan, Bhumi Singh, and Likitha H G — powering iNSIGHTS
+                across 2026.
               </p>
             </div>
           </div>
@@ -97,12 +98,12 @@ export function TeamSection({ team, onOpenPhoto }) {
                           category: 'Core Collective',
                         })
                       }
-                      className="relative block w-full aspect-square overflow-hidden border-b border-white/10 bg-[#06060C] cursor-pointer"
+                      className="relative block w-full aspect-square overflow-hidden border-b border-white/10 bg-[#0B0A14] cursor-pointer"
                       aria-label={`View photo of ${member.name}`}
                     >
                       <img
                         src={member.photo}
-                        alt={member.fullName || member.name}
+                        alt={member.name}
                         width={member.w}
                         height={member.h}
                         loading="lazy"
@@ -123,21 +124,16 @@ export function TeamSection({ team, onOpenPhoto }) {
                         </span>
                       </div>
                       <span className="font-editorial-mono text-[9px] uppercase tracking-wider text-[#71717A] mt-3">
-                        LinkedIn Auth Required
+                        No LinkedIn Photo Set
                       </span>
                     </div>
                   )}
 
                   <div className="p-4 flex-1 flex flex-col justify-between">
                     <div>
-                      <h3 className="text-base md:text-lg font-extrabold text-white tracking-tight">
+                      <h3 className="text-base md:text-lg font-extrabold text-[#E11D74] tracking-tight">
                         {member.name}
                       </h3>
-                      {member.fullName && (
-                        <p className="font-editorial-mono text-[10px] text-[#E11D74] mt-0.5">
-                          {member.fullName}
-                        </p>
-                      )}
                       <p className="text-[11px] text-[#A1A1AA] mt-1">{member.role}</p>
                     </div>
 
