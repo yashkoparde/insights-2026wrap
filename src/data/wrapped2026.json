@@ -345,14 +345,14 @@
         "src": "/media/schools/rambhau-mhalgi-pune-2.jpg",
         "w": 1024,
         "h": 832,
-        "caption": "School Activation Began · Pune",
+        "caption": "School Activation · Pune",
         "location": "5 Dec 2026"
       },
       {
         "src": "/media/schools/agasthya-vidyanikethan-bengaluru.jpg",
         "w": 1024,
         "h": 556,
-        "caption": "School Activation Began · Ullal",
+        "caption": "School Activation · Ullal",
         "location": "5 Dec 2026"
       }
     ]
@@ -480,36 +480,36 @@
       "w": 953,
       "h": 809,
       "caption": "Rambhau Mhalgi Foundation",
-      "organiser": "School Activation Began",
+      "organiser": "School Activation",
       "location": "Pune, Maharashtra · 5 Dec",
-      "category": "School Activation Began"
+      "category": "School Activation"
     },
     {
       "src": "/media/schools/rambhau-mhalgi-pune-2.jpg",
       "w": 1024,
       "h": 832,
       "caption": "Rambhau Mhalgi Foundation",
-      "organiser": "School Activation Began",
+      "organiser": "School Activation",
       "location": "Pune, Maharashtra · 5 Dec",
-      "category": "School Activation Began"
+      "category": "School Activation"
     },
     {
       "src": "/media/schools/agasthya-vidyanikethan-bengaluru.jpg",
       "w": 1024,
       "h": 556,
       "caption": "Agasthya Vidyanikethan",
-      "organiser": "School Activation Began",
+      "organiser": "School Activation",
       "location": "Bengaluru, Karnataka · 5 Dec",
-      "category": "School Activation Began"
+      "category": "School Activation"
     },
     {
       "src": "/media/schools/national-public-school-ullal-bengaluru.jpg",
       "w": 1024,
       "h": 569,
       "caption": "National Public School",
-      "organiser": "School Activation Began",
+      "organiser": "School Activation",
       "location": "Bengaluru, Karnataka · 5 Dec",
-      "category": "School Activation Began"
+      "category": "School Activation"
     },
     {
       "src": "/media/drive/11fPn9S3eD83bgtIiY8_KbYF7xQcWQm6r_1.jpg",
@@ -4040,7 +4040,7 @@
       "day": 5,
       "dateLabel": "5 December 2026",
       "kind": "school",
-      "kindLabel": "School Activation Began",
+      "kindLabel": "School Activation",
       "title": "Agasthya Vidyanikethan",
       "organiser": "iNSIGHTS School Outreach",
       "institution": "Agasthya Vidyanikethan, Ullal",
@@ -4048,7 +4048,7 @@
       "state": "Karnataka",
       "mode": "Offline",
       "sponsor": "iNSIGHTS",
-      "category": "School Activation Began · Class 6–8",
+      "category": "School Activation · Class 6–8",
       "participantsLabel": "Class 6–8",
       "participantsMin": null,
       "featured": true,
@@ -4068,7 +4068,7 @@
       "day": 5,
       "dateLabel": "5 December 2026",
       "kind": "school",
-      "kindLabel": "School Activation Began",
+      "kindLabel": "School Activation",
       "title": "National Public School",
       "organiser": "iNSIGHTS School Outreach",
       "institution": "National Public School, Ullal",
@@ -4076,7 +4076,7 @@
       "state": "Karnataka",
       "mode": "Offline",
       "sponsor": "iNSIGHTS",
-      "category": "School Activation Began · Class 8–10",
+      "category": "School Activation · Class 8–10",
       "participantsLabel": "Class 8–10",
       "participantsMin": null,
       "featured": true,
@@ -4096,7 +4096,7 @@
       "day": 5,
       "dateLabel": "5 December 2026",
       "kind": "school",
-      "kindLabel": "School Activation Began",
+      "kindLabel": "School Activation",
       "title": "Rambhau Mhalgi Foundation",
       "organiser": "iNSIGHTS School Outreach",
       "institution": "Rambhau Mhalgi Foundation",
@@ -4104,7 +4104,7 @@
       "state": "Maharashtra",
       "mode": "Offline",
       "sponsor": "iNSIGHTS",
-      "category": "School Activation Began · Pune",
+      "category": "School Activation · Pune",
       "participantsLabel": "Pune · Offline",
       "participantsMin": null,
       "featured": true,
@@ -7342,36 +7342,36 @@
       "w": 953,
       "h": 809,
       "caption": "Rambhau Mhalgi Foundation",
-      "organiser": "School Activation Began",
+      "organiser": "School Activation",
       "location": "Pune, Maharashtra · 5 Dec",
-      "category": "School Activation Began"
+      "category": "School Activation"
     },
     {
       "src": "/media/schools/rambhau-mhalgi-pune-2.jpg",
       "w": 1024,
       "h": 832,
       "caption": "Rambhau Mhalgi Foundation",
-      "organiser": "School Activation Began",
+      "organiser": "School Activation",
       "location": "Pune, Maharashtra · 5 Dec",
-      "category": "School Activation Began"
+      "category": "School Activation"
     },
     {
       "src": "/media/schools/agasthya-vidyanikethan-bengaluru.jpg",
       "w": 1024,
       "h": 556,
       "caption": "Agasthya Vidyanikethan",
-      "organiser": "School Activation Began",
+      "organiser": "School Activation",
       "location": "Bengaluru, Karnataka · 5 Dec",
-      "category": "School Activation Began"
+      "category": "School Activation"
     },
     {
       "src": "/media/schools/national-public-school-ullal-bengaluru.jpg",
       "w": 1024,
       "h": 569,
       "caption": "National Public School",
-      "organiser": "School Activation Began",
+      "organiser": "School Activation",
       "location": "Bengaluru, Karnataka · 5 Dec",
-      "category": "School Activation Began"
+      "category": "School Activation"
     },
     {
       "src": "/media/drive/1DDe8Roz78b0NAh4jJj2eYtcu3sd7q-bH_1.jpg",

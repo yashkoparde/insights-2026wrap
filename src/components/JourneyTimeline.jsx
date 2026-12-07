@@ -175,7 +175,7 @@ export function JourneyTimeline({ timelineEvents, monthHeaders, onOpenPhoto }) {
                                 }
                               >
                                 {ev.kind === 'school'
-                                  ? `${ev.dateLabel} · School Activation Began`
+                                  ? `${ev.dateLabel} · School Activation`
                                   : ev.dateLabel}
                               </span>
                               {ev.participantsLabel && (
