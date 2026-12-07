@@ -2,8 +2,8 @@
   "metrics": {
     "campusAmbassadors": 150,
     "activeEventLeadsInTracker": 26,
-    "uniqueEventsTotal": 83,
-    "timelineTotalItems": 94,
+    "uniqueEventsTotal": 86,
+    "timelineTotalItems": 97,
     "caEventsRaw": 58,
     "caEventsStandalone": 53,
     "caOfflineCount": 43,
@@ -17,7 +17,7 @@
     "institutionsReached": 56,
     "caParticipantsMin": 5580,
     "caParticipantsMax": 6248,
-    "totalPhotosInGallery": 255
+    "totalPhotosInGallery": 259
   },
   "wrappedStories": [
     {
@@ -25,7 +25,7 @@
       "kicker": "THE NETWORK",
       "stat": "150",
       "title": "Campus Ambassadors Across Bharat",
-      "caption": "150 student leaders powering 83 unique events across 32 cities & 14 states in 2026.",
+      "caption": "150 student leaders powering 86 unique events across 32 cities & 14 states in 2026.",
       "bg": "#E11D74",
       "fg": "#FFFFFF",
       "photo": "/media/drive/1W1f-w6ZHyVCoX_tA9CNNy6_1HV3zcQ_2_1.jpg",
@@ -342,18 +342,18 @@
         "location": "Innovation of the Year"
       },
       {
-        "src": "/media/drive/1o--rW5owJc4T-6XNRcsf_47fUUH_oTNq_3.jpg",
-        "w": 1200,
-        "h": 900,
-        "caption": "CA Season 2 Network Launch",
-        "location": "1 Dec 2026 · Pan-India"
+        "src": "/media/schools/rambhau-mhalgi-pune-2.jpg",
+        "w": 1024,
+        "h": 832,
+        "caption": "School Activation Began · Pune",
+        "location": "5 Dec 2026"
       },
       {
-        "src": "/media/campus/tiips-code-nakshatra.jpg",
-        "w": 1400,
-        "h": 933,
-        "caption": "83 Unique Events Across India",
-        "location": "2027 & Beyond"
+        "src": "/media/schools/agasthya-vidyanikethan-bengaluru.jpg",
+        "w": 1024,
+        "h": 556,
+        "caption": "School Activation Began · Ullal",
+        "location": "5 Dec 2026"
       }
     ]
   },
@@ -476,6 +476,42 @@
       "category": "Awards & Honours"
     },
     {
+      "src": "/media/schools/rambhau-mhalgi-pune-1.jpg",
+      "w": 953,
+      "h": 809,
+      "caption": "Rambhau Mhalgi Foundation",
+      "organiser": "School Activation Began",
+      "location": "Pune, Maharashtra · 5 Dec",
+      "category": "School Activation Began"
+    },
+    {
+      "src": "/media/schools/rambhau-mhalgi-pune-2.jpg",
+      "w": 1024,
+      "h": 832,
+      "caption": "Rambhau Mhalgi Foundation",
+      "organiser": "School Activation Began",
+      "location": "Pune, Maharashtra · 5 Dec",
+      "category": "School Activation Began"
+    },
+    {
+      "src": "/media/schools/agasthya-vidyanikethan-bengaluru.jpg",
+      "w": 1024,
+      "h": 556,
+      "caption": "Agasthya Vidyanikethan",
+      "organiser": "School Activation Began",
+      "location": "Bengaluru, Karnataka · 5 Dec",
+      "category": "School Activation Began"
+    },
+    {
+      "src": "/media/schools/national-public-school-ullal-bengaluru.jpg",
+      "w": 1024,
+      "h": 569,
+      "caption": "National Public School",
+      "organiser": "School Activation Began",
+      "location": "Bengaluru, Karnataka · 5 Dec",
+      "category": "School Activation Began"
+    },
+    {
       "src": "/media/drive/11fPn9S3eD83bgtIiY8_KbYF7xQcWQm6r_1.jpg",
       "w": 1200,
       "h": 900,
@@ -536,42 +572,6 @@
       "caption": "The Truth Hunt",
       "organiser": "Eerla Naveen",
       "location": "September 2026",
-      "category": "Campus Activation"
-    },
-    {
-      "src": "/media/drive/1IkTqtm_Zf352wP3P7XqkJmpebmc0WTi2_1.jpg",
-      "w": 1200,
-      "h": 640,
-      "caption": "iNSIGHTS Online Campus Session",
-      "organiser": "Riya Singh",
-      "location": "November 2026",
-      "category": "Campus Activation"
-    },
-    {
-      "src": "/media/drive/1JfnUaaexXSPyf_BPl8zdbr-jPY4p8rZR_1.jpg",
-      "w": 1200,
-      "h": 637,
-      "caption": "Awarness",
-      "organiser": "Riya Singh",
-      "location": "September 2026",
-      "category": "Campus Activation"
-    },
-    {
-      "src": "/media/drive/1JyauXRWR9r2O4gh7fxMagskWcFMbzavn_1.jpg",
-      "w": 1200,
-      "h": 800,
-      "caption": "Hackquest",
-      "organiser": "Eren",
-      "location": "The Circle Work",
-      "category": "Campus Activation"
-    },
-    {
-      "src": "/media/drive/1KkqHaoctJPqbexF4H5AKrJX6RuK7poTR_1.jpg",
-      "w": 1080,
-      "h": 618,
-      "caption": "iNSIGHTS Online Campus Session",
-      "organiser": "Bharat Bansal",
-      "location": "November 2026",
       "category": "Campus Activation"
     }
   ],
@@ -4035,6 +4035,97 @@
       ]
     },
     {
+      "id": "school-dec-agasthya",
+      "month": "December",
+      "day": 5,
+      "dateLabel": "5 December 2026",
+      "kind": "school",
+      "kindLabel": "School Activation Began",
+      "title": "Agasthya Vidyanikethan",
+      "organiser": "iNSIGHTS School Outreach",
+      "institution": "Agasthya Vidyanikethan, Ullal",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "mode": "Offline",
+      "sponsor": "iNSIGHTS",
+      "category": "School Activation Began · Class 6–8",
+      "participantsLabel": "Class 6–8",
+      "participantsMin": null,
+      "featured": true,
+      "photos": [
+        {
+          "src": "/media/schools/agasthya-vidyanikethan-bengaluru.jpg",
+          "w": 1024,
+          "h": 556,
+          "label": "Agasthya Vidyanikethan · Class 6–8",
+          "representative": false
+        }
+      ]
+    },
+    {
+      "id": "school-dec-nps",
+      "month": "December",
+      "day": 5,
+      "dateLabel": "5 December 2026",
+      "kind": "school",
+      "kindLabel": "School Activation Began",
+      "title": "National Public School",
+      "organiser": "iNSIGHTS School Outreach",
+      "institution": "National Public School, Ullal",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "mode": "Offline",
+      "sponsor": "iNSIGHTS",
+      "category": "School Activation Began · Class 8–10",
+      "participantsLabel": "Class 8–10",
+      "participantsMin": null,
+      "featured": true,
+      "photos": [
+        {
+          "src": "/media/schools/national-public-school-ullal-bengaluru.jpg",
+          "w": 1024,
+          "h": 569,
+          "label": "National Public School · Class 8–10",
+          "representative": false
+        }
+      ]
+    },
+    {
+      "id": "school-dec-rambhau",
+      "month": "December",
+      "day": 5,
+      "dateLabel": "5 December 2026",
+      "kind": "school",
+      "kindLabel": "School Activation Began",
+      "title": "Rambhau Mhalgi Foundation",
+      "organiser": "iNSIGHTS School Outreach",
+      "institution": "Rambhau Mhalgi Foundation",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "mode": "Offline",
+      "sponsor": "iNSIGHTS",
+      "category": "School Activation Began · Pune",
+      "participantsLabel": "Pune · Offline",
+      "participantsMin": null,
+      "featured": true,
+      "photos": [
+        {
+          "src": "/media/schools/rambhau-mhalgi-pune-1.jpg",
+          "w": 953,
+          "h": 809,
+          "label": "Rambhau Mhalgi Foundation Session",
+          "representative": false
+        },
+        {
+          "src": "/media/schools/rambhau-mhalgi-pune-2.jpg",
+          "w": 1024,
+          "h": 832,
+          "label": "iNSIGHTS Lab Presentation · Pune",
+          "representative": false
+        }
+      ]
+    },
+    {
       "id": "aw-08",
       "month": "December",
       "day": null,
@@ -4221,7 +4312,7 @@
     {
       "name": "Yash Koparde",
       "eventsCount": 7,
-      "eventsLabel": "7+ Events",
+      "eventsLabel": "7 Events",
       "cities": [
         "Bengaluru",
         "Belagavi",
@@ -4231,7 +4322,7 @@
         "Karnataka"
       ],
       "loggedParticipantsMin": 850,
-      "participantsLabel": "850+ Reached"
+      "participantsLabel": "850"
     },
     {
       "name": "Riya Ojha",
@@ -7245,6 +7336,42 @@
       "organiser": "Team iNSIGHTS",
       "location": "2026 Honour · Year-End Finale",
       "category": "Awards & Honours"
+    },
+    {
+      "src": "/media/schools/rambhau-mhalgi-pune-1.jpg",
+      "w": 953,
+      "h": 809,
+      "caption": "Rambhau Mhalgi Foundation",
+      "organiser": "School Activation Began",
+      "location": "Pune, Maharashtra · 5 Dec",
+      "category": "School Activation Began"
+    },
+    {
+      "src": "/media/schools/rambhau-mhalgi-pune-2.jpg",
+      "w": 1024,
+      "h": 832,
+      "caption": "Rambhau Mhalgi Foundation",
+      "organiser": "School Activation Began",
+      "location": "Pune, Maharashtra · 5 Dec",
+      "category": "School Activation Began"
+    },
+    {
+      "src": "/media/schools/agasthya-vidyanikethan-bengaluru.jpg",
+      "w": 1024,
+      "h": 556,
+      "caption": "Agasthya Vidyanikethan",
+      "organiser": "School Activation Began",
+      "location": "Bengaluru, Karnataka · 5 Dec",
+      "category": "School Activation Began"
+    },
+    {
+      "src": "/media/schools/national-public-school-ullal-bengaluru.jpg",
+      "w": 1024,
+      "h": 569,
+      "caption": "National Public School",
+      "organiser": "School Activation Began",
+      "location": "Bengaluru, Karnataka · 5 Dec",
+      "category": "School Activation Began"
     },
     {
       "src": "/media/drive/1DDe8Roz78b0NAh4jJj2eYtcu3sd7q-bH_1.jpg",

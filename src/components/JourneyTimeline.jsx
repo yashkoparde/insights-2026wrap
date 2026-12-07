@@ -12,7 +12,7 @@ const MONTHS = [
   { num: '09', name: 'September', theme: 'Nationwide Wave', highlight: 'WCTM (400+ · Raksha), BIT Sindri Freshers (Riya Ojha) & ACET Aligarh.' },
   { num: '10', name: 'October', theme: 'IBM Bengaluru & Audis', highlight: 'IBM Bengaluru (150+ professionals · Yash), 480 students in git init & KIT Kanpur (350 · Bhumi).' },
   { num: '11', name: 'November', theme: 'aRTH & Campus Finisher', highlight: 'aRTH by iNSIGHTS across KITS Akshar (Kapa Mahadeva) & campus finals.' },
-  { num: '12', name: 'December', theme: 'Season 2 & Finale', highlight: 'Icon Awards 2026 & Campus Ambassador Season 2 kickoff.' },
+  { num: '12', name: 'December', theme: 'School Activation Began & Season 2', highlight: 'School activations began 5 Dec across Agasthya Vidyanikethan & National Public School (Ullal, Bengaluru) and Rambhau Mhalgi Foundation (Pune).' },
 ];
 
 export function JourneyTimeline({ timelineEvents, monthHeaders, onOpenPhoto }) {
@@ -165,8 +165,18 @@ export function JourneyTimeline({ timelineEvents, monthHeaders, onOpenPhoto }) {
                           <div>
                             {/* Clean Editorial Meta Rail (Plain Typography Only) */}
                             <div className="flex flex-wrap items-baseline justify-between gap-2 pb-2.5 mb-2.5 border-b border-white/8 font-editorial-mono text-[11px]">
-                              <span className={isAward ? 'text-[#E11D74] uppercase tracking-[0.14em]' : 'text-[#8B5CF6]'}>
-                                {ev.dateLabel}
+                              <span
+                                className={
+                                  isAward
+                                    ? 'text-[#E11D74] uppercase tracking-[0.14em]'
+                                    : ev.kind === 'school'
+                                    ? 'text-[#D946EF] uppercase tracking-[0.12em]'
+                                    : 'text-[#8B5CF6]'
+                                }
+                              >
+                                {ev.kind === 'school'
+                                  ? `${ev.dateLabel} · School Activation Began`
+                                  : ev.dateLabel}
                               </span>
                               {ev.participantsLabel && (
                                 <span className="text-white tabular-nums">
